@@ -344,14 +344,14 @@
 ; Tipo recursión: No aplica
 (define (usePokemonAbility juego cartaPokemon args)
   (let* ([jugador (game-get-current-player juego)]
-         [pip (buscar-pokemon-en-juego jugador cartaPokemon)]
-         [carta (pip-card pip)]
-         [hab (card-ability carta)])
+         [pip (buscar-pokemon-en-juego jugador cartaPokemon)])
     (cond
-      [(null? hab)
+      [(not pip)
+       (error "usePokemonAbility: Pokémon no encontrado en juego")]
+      [(null? (card-ability (pip-card pip)))
        (error "usePokemonAbility: el Pokémon no tiene habilidad")]
       [else
-       ((ability-action hab) juego args)])))
+       ((ability-action (card-ability (pip-card pip))) juego args)])))
 
 ;; ============================================================
 ;; RF15 - usePokemonAttack
