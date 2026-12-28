@@ -1,5 +1,5 @@
 /**
- * Carta de entrenador (RF06). Ejecuta un efecto sobre la partida. Es de tipo
+ * Carta de entrenador. Ejecuta un efecto sobre la partida. Es de tipo
  * "partidario" (una vez por turno) u "objeto" (uso ilimitado). El efecto se
  * resuelve polimorficamente mediante Efecto.
  */

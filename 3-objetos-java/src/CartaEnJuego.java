@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Pokemon en juego (RF01). Envuelve a una CartaPokemon y agrega el estado
+ * Pokemon en juego. Envuelve a una CartaPokemon y agrega el estado
  * cambiante: energias unidas, dano acumulado, estado especial, cartas de las
  * que evoluciono y turnos en juego. Cada instancia tiene un idInstancia unico
  * que permite distinguir dos Pokemon en juego de la misma carta.
@@ -78,7 +78,7 @@ public class CartaEnJuego {
     }
 
     /**
-     * Une una carta de energia a este Pokemon (RF14).
+     * Une una carta de energia a este Pokemon.
      *
      * @param energia energia a unir
      */
@@ -136,7 +136,7 @@ public class CartaEnJuego {
     }
 
     /**
-     * Evoluciona este Pokemon (RF15): la evolucion pasa a ser la carta superior,
+     * Evoluciona este Pokemon: la evolucion pasa a ser la carta superior,
      * la carta anterior queda debajo, se conservan energias y dano, y se curan
      * los estados especiales. Reinicia los turnos en juego.
      *

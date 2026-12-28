@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Mazo de un jugador (RF07, RF08). Coleccion ordenada de exactamente 60 cartas
+ * Mazo de un jugador. Coleccion ordenada de exactamente 60 cartas
  * que respeta las reglas de construccion y permite un barajado reproducible a
  * partir de una semilla.
  */
@@ -23,7 +23,7 @@ public class Mazo {
 
     /**
      * @param nombre nombre identificador del mazo
-     * @param cartas lista de 60 cartas que cumple las reglas del RF07
+     * @param cartas lista de 60 cartas que cumple las reglas de construccion
      */
     public Mazo(String nombre, List<Carta> cartas) {
         validar(cartas);
@@ -32,7 +32,7 @@ public class Mazo {
     }
 
     /**
-     * Verifica las reglas de construccion del mazo (RF07).
+     * Verifica las reglas de construccion del mazo.
      *
      * @param cartas lista de cartas candidata
      */
@@ -66,8 +66,8 @@ public class Mazo {
     }
 
     /**
-     * Generador pseudoaleatorio congruencial del enunciado (RF08). Reutilizado
-     * tambien para el lanzamiento de moneda (RF09) y efectos de moneda (RF18).
+     * Generador pseudoaleatorio congruencial del enunciado. Reutilizado
+     * tambien para el lanzamiento de moneda y efectos de moneda.
      *
      * @param xn valor actual de la secuencia
      * @return siguiente valor de la secuencia
@@ -77,7 +77,7 @@ public class Mazo {
     }
 
     /**
-     * Baraja el mazo en su lugar de forma reproducible (RF08), usando el
+     * Baraja el mazo en su lugar de forma reproducible, usando el
      * generador congruencial con la semilla dada (mezcla tipo Fisher-Yates).
      *
      * @param semilla semilla inicial de la secuencia

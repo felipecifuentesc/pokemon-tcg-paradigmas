@@ -73,11 +73,10 @@ La clase `RecomendadorIA` es opcional: envía el estado de la partida a Google G
 - Es un modelo de las reglas principales, no una implementación completa del juego oficial.
 - Las versiones en Racket y Prolog se usan desde scripts; solo la de Java tiene menú interactivo.
 - Las cartas de ejemplo cambian entre versiones, así que las partidas no son comparables jugada a jugada.
-- En Racket, usar la habilidad de un Pokémon que aún no está en juego termina en un error interno en vez de un mensaje claro.
 
 ## Contexto
 
-Lo desarrollé en 2026 como laboratorios del ramo Paradigmas de Programación, en la Universidad de Santiago de Chile. El curso entregó las reglas, las enumeraciones de `base.rkt`, el generador pseudoaleatorio y parte de las cartas y del guion de pruebas. Los códigos `RF` de los comentarios son los requerimientos funcionales del curso.
+Lo desarrollé en 2026 como laboratorios del ramo Paradigmas de Programación, en la Universidad de Santiago de Chile. El curso entregó las reglas, las enumeraciones de `base.rkt`, el generador pseudoaleatorio y parte de las cartas y del guion de pruebas.
 
 ## Licencia
 

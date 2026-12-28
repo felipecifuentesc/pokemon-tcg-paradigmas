@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ============================================================
-;; Script de verificación - Paso 2 (RF03 - TDA Card)
+;; Script de verificación - Paso 2 (TDA Card)
 ;; Usa exactamente las definiciones del script del enunciado
 ;; ============================================================
 
@@ -20,7 +20,7 @@
 (define accion-cambio (lambda (juego args) juego))
 
 ;; ============================================================
-;; RF02 - ATAQUES (del enunciado)
+;; ATAQUES (del enunciado)
 ;; ============================================================
 (define a1 (attack '(psychic) "Pequeña Rabieta" "Inflige 20 de daño" accion-sin-efecto))
 (define a2 (attack '(psychic colorless) "Pesadilla" "Lanza 1 moneda. Si sale cara, el Pokémon Activo rival queda Dormido" accion-dormir))
@@ -37,15 +37,15 @@
 (define a14 (attack '(water water colorless) "Hidrobomba" "Inflige 90 de daño" accion-sin-efecto))
 (define a15 (attack '(colorless colorless) "Placaje Tóxico" "Inflige 20 de daño y envenena al rival" accion-envenenar))
 
-;; RF02b - HABILIDADES
+;; HABILIDADES
 (define hab1 (ability "Traspaso de Energía" "Mueve 1 energía de un Pokémon de tu banca a otro" accion-mover-energia))
 (define hab2 (ability "Pescar" "Roba 1 carta adicional del mazo" accion-robar-carta))
 
 ;; ============================================================
-;; RF03 - CARTAS (del enunciado)
+;; CARTAS (del enunciado)
 ;; ============================================================
 
-(displayln "=== PRUEBAS RF03 - TDA CARD ===\n")
+(displayln "=== PRUEBAS TDA CARD ===\n")
 
 ;; --- Cartas Pokémon Mazo 1 ---
 (define c1 (card 'pokemon "Gastly" null 40 'psychic 'darkness 'fighting 1 #f null (list a1 a2)))
@@ -127,4 +127,4 @@
 (display "  card-pokemon? de ce-psi: ") (displayln (card-pokemon? ce-psi))
 (display "  card-trainer? de c1: ") (displayln (card-trainer? c1))
 
-(displayln "\n=== TODAS LAS PRUEBAS RF03 COMPLETADAS ===")
+(displayln "\n=== TODAS LAS PRUEBAS COMPLETADAS ===")

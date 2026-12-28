@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Integracion con Google Gemini (RF-Opcional). Envia informacion de la partida
+ * Integracion con Google Gemini. Envia informacion de la partida
  * o del mazo y obtiene una lista de hasta 10 recomendaciones. Usa unicamente el
  * cliente HTTP del core de Java 11 (java.net.http), sin librerias externas. La
  * API KEY se lee de la variable de entorno GEMINI_API_KEY (no se guarda en el

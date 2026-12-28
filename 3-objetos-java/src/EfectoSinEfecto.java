@@ -2,7 +2,7 @@ import java.util.List;
 
 /**
  * Efecto vacio: el ataque, habilidad o carta no realiza ninguna accion
- * adicional (RF04).
+ * adicional.
  */
 public class EfectoSinEfecto implements Efecto {
 

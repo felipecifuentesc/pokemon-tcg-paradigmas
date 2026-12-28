@@ -1,5 +1,5 @@
 /**
- * Carta de energia basica (RF03). Su nombre representa el tipo de energia
+ * Carta de energia basica. Su nombre representa el tipo de energia
  * (por ejemplo: Fuego, Agua, Incolora).
  */
 public class CartaEnergia extends Carta {

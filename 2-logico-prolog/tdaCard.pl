@@ -89,7 +89,6 @@ createPokemonCard(Expansion, Numero, Nombre, EvolucionaDe, Ps, Tipo, Debilidad,
 
 % ----------------------------------------------------------------------------
 % createTrainerCard(+Expansion, +Numero, +Nombre, +Tipo, +Texto, +Pred, -C)
-%   [RF05]
 % Descripcion: crea una carta de entrenador. Tipo es "partidario" u "objeto".
 %   Texto es la descripcion del efecto y Pred el predicado que lo realiza.
 % Tipo: constructor con validacion directa.

@@ -81,27 +81,27 @@
 (displayln "  PRIMERO: EJEMPLOS POR FUNCIÓN")
 (displayln "============================================================\n")
 
-;;  RF01 a RF03: Constructores y Selectores 
-(displayln "=== RF02: TDA Ataque y Habilidad  ===")
+;;  Constructores y Selectores 
+(displayln "=== TDA Ataque y Habilidad  ===")
 (display "1. attack? de un ataque válido: ") (displayln (attack? a1))
 (display "2. attack? de un valor inválido: ") (displayln (attack? ct6))
 (display "3. ability-name de una habilidad: ") (displayln (ability-name hab1))
 
-(displayln "\n=== RF03: TDA Card ===")
+(displayln "\n=== TDA Card ===")
 (display "1. card-pokemon? Gastly: ") (displayln (card-pokemon? c1))
 (display "2. card-energy? Pikachu: ") (displayln (card-energy? c7))
 (display "3. card-hp de Mewtwo EX: ") (displayln (card-hp c6))
 
-;;  RF04: deck 
-(displayln "\n=== RF04: TDA Deck ===")
+;;  deck 
+(displayln "\n=== TDA Deck ===")
 (display "1. deck con 60 cartas (d1): ") (displayln (deck? d1))
 (display "2. deck con 60 cartas (d2): ") (displayln (deck? d2))
 (display "3. ERROR deck con menos de 60 cartas: ")
 (with-handlers ([exn:fail? (lambda (e) (displayln (exn-message e)))])
   (deck c1 c2 c3))
 
-;;  RF05: shuffleDeck 
-(displayln "\n=== RF05: shuffleDeck ===")
+;;  shuffleDeck 
+(displayln "\n=== shuffleDeck ===")
 (define d1-s1 (shuffleDeck d1 123))
 (define d1-s2 (shuffleDeck d1 123))
 (define d1-s3 (shuffleDeck d1 999))
@@ -109,8 +109,8 @@
 (display "2. Misma semilla, mismo resultado (123 = 123): ") (displayln (equal? (map card-name (deck-cards d1-s1)) (map card-name (deck-cards d1-s2))))
 (display "3. Shuffle semilla 999 (distinto): ") (displayln (not (equal? (map card-name (deck-cards d1-s1)) (map card-name (deck-cards d1-s3)))))
 
-;;  RF06: initGame 
-(displayln "\n=== RF06: initGame ===")
+;;  initGame 
+(displayln "\n=== initGame ===")
 (define g-start1 (initGame d1 d2 1531312))
 (define g-start2 (initGame d1 d2 4))
 (define g-start3 (initGame d1 d2 123))
@@ -125,8 +125,8 @@
   (displayln (ormap card-basic-pokemon? primeras-7-cartas)))
   (displayln " - No tiene básicos pero al usar initGame con la semilla 4 si entrega una mano válida gracias a la función sacar-mano-con-basico.")
 
-;;  RF07: printGame 
-(displayln "\n=== RF07: printGame ===")
+;;  printGame 
+(displayln "\n=== printGame ===")
 (display "1. Imprimir vista de J1 (oculta cartas de J2):\n") 
 (displayln (printGame g-start1 1))
 (display "2. Imprimir vista de J2 (oculta cartas de J1):\n") 
@@ -134,12 +134,12 @@
 (display "3. Imprimir juego con otra semilla inicial:\n")
 (displayln (printGame g-start2 1))
 
-;;  RF08 a RF15: Funciones de juego 
+;;  Funciones de juego 
 ;; Para estas pruebas usaremos el juego inicial g-start1 (inicia J1)
-(displayln "\n=== Pruebas de RF08 a RF15 ===")
+(displayln "\n=== Pruebas de las funciones de juego ===")
 (define p-draw (drawCardFromDeck g-start1))  ; J1 roba
 
-(displayln "\n--- RF08: playToBench")
+(displayln "\n--- playToBench")
 (define p-bench1 (playToBench p-draw c1))
 (display "1. Jugar Básico a banca (Gastly): OK. Tamaño banca: ") (displayln (length (player-bench (game-player1 p-bench1))))
 (display "2. ERROR Jugar carta de Energía a la banca: ")
@@ -149,7 +149,7 @@
 (with-handlers ([exn:fail? (lambda (e) (displayln (exn-message e)))])
   (playToBench p-bench1 c4))
 
-(displayln "\n--- RF09: changeActivePokemon")
+(displayln "\n--- changeActivePokemon")
 (define p-active1 (changeActivePokemon p-bench1 c1))
 (display "1. Promover Gastly (desde banca) a activo (sin costo inicial): OK. Activo: ") (displayln (pip-name (player-active (game-player1 p-active1))))
 (display "2. ERROR Promover un Pokémon que no está en la banca (Mewtwo EX): ")
@@ -162,7 +162,7 @@
 (define p-active2 (changeActivePokemon p-act2 c3))
 (displayln (pip-name (player-active (game-player1 p-active2))))
 
-(displayln "\n--- RF10: drawCardFromDeck")
+(displayln "\n--- drawCardFromDeck")
 (display "1. Validar robar carta al inicio del turno (estado draw-done pasa a #t): ")
 (displayln (game-draw-done p-draw))
 (display "2. Robar carta teniendo el mazo vacío (Declara ganador al oponente): ")
@@ -174,7 +174,7 @@
 (display "3. Verificar que el mazo reduce su tamaño tras robar 1 vez: ")
 (displayln (< (length (player-deck (game-player1 p-draw))) (length (player-deck (game-player1 g-start1)))))
 
-(displayln "\n--- RF11: useEnergyCard")
+(displayln "\n--- useEnergyCard")
 (define e-game p-active1)
 (define e-game1 (useEnergyCard e-game c1 ce-psi))
 (display "1. Adjuntar 1 Energía Psíquica al activo (Gastly): OK\n")
@@ -186,7 +186,7 @@
   (useEnergyCard e-game c6 ce-psi))
 (display "\n")
 
-(displayln "\n--- RF12: evolvePokemon ")
+(displayln "\n--- evolvePokemon ")
 ;; Para evolucionar, el Pokémon debe llevar al menos 1 turno.
 (display "1. ERROR Evolucionar un Pokémon en el mismo turno que se jugó: ")
 (with-handlers ([exn:fail? (lambda (e) (displayln (exn-message e)))])
@@ -206,7 +206,7 @@
 (define ev-ok (evolvePokemon ev-game3 c1 c4))
 (displayln (pip-name (player-active (game-player1 ev-ok))))
 
-(displayln "\n--- RF13: useTrainerCard")
+(displayln "\n--- useTrainerCard")
 (display "1. Usar Superpoción (Objeto): OK\n")
 (define tr-1 (useTrainerCard ev-ok ct5 '()))
 (display "2. Usar Profesora Encina (Partidario): OK\n")
@@ -215,7 +215,7 @@
 (with-handlers ([exn:fail? (lambda (e) (displayln (exn-message e)))])
   (useTrainerCard tr-2 ct6 '()))
 
-(displayln "\n--- RF14: usePokemonAbility")
+(displayln "\n--- usePokemonAbility")
 (display "1. ERROR Intentar usar habilidad de Abra ANTES de bajarlo a la mesa: ")
 (with-handlers ([exn:fail? (lambda (e) (displayln (exn-message e)))])
   (usePokemonAbility tr-2 c9 '()))
@@ -227,7 +227,7 @@
 (with-handlers ([exn:fail? (lambda (e) (displayln (exn-message e)))])
   (usePokemonAbility ab-2 c4 '()))
 
-(displayln "\n--- RF15: usePokemonAttack")
+(displayln "\n--- usePokemonAttack")
 (display "1. Ataque null (pasar el turno sin atacar): OK\n")
 (define atk-1 (usePokemonAttack ab-2 c4 null '()))
 (display "2. ERROR Atacar con ataque que requiere más energías de las adjuntas (Haunter Bola Sombra necesita 2): ")

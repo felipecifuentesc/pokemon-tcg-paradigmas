@@ -1,8 +1,8 @@
 import java.util.List;
 
 /**
- * Partida (RF01). Reune a ambos jugadores y sabe de quien es el turno. Su
- * metodo estatico iniciar realiza el arranque de la partida (RF09).
+ * Partida. Reune a ambos jugadores y sabe de quien es el turno. Su
+ * metodo estatico iniciar realiza el arranque de la partida.
  */
 public class Juego {
 
@@ -28,7 +28,7 @@ public class Juego {
     }
 
     /**
-     * Arranca una partida (RF09): copia y baraja ambos mazos, reparte la mano de
+     * Arranca una partida: copia y baraja ambos mazos, reparte la mano de
      * 7 (rebarajando si no hay Pokemon basico), ubica 6 premios por jugador y
      * decide con una moneda quien comienza (paridad del generador).
      *
@@ -109,7 +109,7 @@ public class Juego {
     }
 
     /**
-     * Lanza una moneda reproducible usando el generador congruencial (RF08).
+     * Lanza una moneda reproducible usando el generador congruencial.
      *
      * @return true si sale "cara" (resultado par), false si "cruz"
      */
@@ -120,7 +120,7 @@ public class Juego {
 
     /**
      * Aplica dano al Pokemon activo rival considerando debilidad (x2) y
-     * resistencia (-30, minimo 0), y resuelve el Knock Out si corresponde (RF18).
+     * resistencia (-30, minimo 0), y resuelve el Knock Out si corresponde.
      * Publico para que efectos de dano variable (monedas) lo reutilicen.
      *
      * @param danoBase dano base a aplicar
@@ -172,7 +172,7 @@ public class Juego {
     }
 
     /**
-     * Pasa el turno al oponente (RF18): procesa el fin de turno del jugador
+     * Pasa el turno al oponente: procesa el fin de turno del jugador
      * actual (estados) y prepara el turno del siguiente.
      */
     public void pasarTurno() {
@@ -217,7 +217,7 @@ public class Juego {
     }
 
     /**
-     * Usa un ataque del Pokemon activo del jugador actual (RF18): valida energias,
+     * Usa un ataque del Pokemon activo del jugador actual: valida energias,
      * ejecuta el efecto polimorfico, aplica el dano con debilidad/resistencia,
      * resuelve KO/premios/victoria y pasa el turno. Si el nombre es null, no
      * ataca y solo pasa el turno.
@@ -287,7 +287,7 @@ public class Juego {
     }
 
     /**
-     * Juega un Pokemon basico de la mano del jugador actual a su banca (RF11).
+     * Juega un Pokemon basico de la mano del jugador actual a su banca.
      *
      * @param carta carta de la mano
      */
@@ -298,7 +298,7 @@ public class Juego {
     }
 
     /**
-     * Cambia el Pokemon activo del jugador actual por uno de su banca (RF12).
+     * Cambia el Pokemon activo del jugador actual por uno de su banca.
      *
      * @param objetivo Pokemon en juego de la banca
      */
@@ -309,7 +309,7 @@ public class Juego {
     }
 
     /**
-     * Une una energia de la mano del jugador actual a un Pokemon en juego (RF14).
+     * Une una energia de la mano del jugador actual a un Pokemon en juego.
      *
      * @param energia  energia de la mano
      * @param objetivo Pokemon en juego que la recibe
@@ -322,7 +322,7 @@ public class Juego {
     }
 
     /**
-     * Evoluciona un Pokemon en juego del jugador actual (RF15).
+     * Evoluciona un Pokemon en juego del jugador actual.
      *
      * @param objetivo  Pokemon en juego a evolucionar
      * @param evolucion carta de evolucion de la mano
@@ -335,7 +335,7 @@ public class Juego {
     }
 
     /**
-     * Usa una carta de entrenador de la mano del jugador actual (RF16),
+     * Usa una carta de entrenador de la mano del jugador actual,
      * ejecutando su efecto polimorficamente. Tras usarse va al descarte. Las
      * "partidario" solo una vez por turno; las "objeto" sin limite.
      *
@@ -359,7 +359,7 @@ public class Juego {
     }
 
     /**
-     * Usa la habilidad de un Pokemon en juego del jugador actual (RF17),
+     * Usa la habilidad de un Pokemon en juego del jugador actual,
      * ejecutando su efecto polimorficamente. Las habilidades no cuestan energia.
      *
      * @param pokemon Pokemon en juego cuya habilidad se usa
@@ -379,7 +379,7 @@ public class Juego {
     }
 
     /**
-     * Roba una carta del mazo del jugador actual (RF13). Solo puede ser la
+     * Roba una carta del mazo del jugador actual. Solo puede ser la
      * primera accion del turno. Si el mazo esta vacio, gana el oponente.
      *
      * @return la carta robada, o null si el mazo estaba vacio (partida terminada)
@@ -399,7 +399,7 @@ public class Juego {
     }
 
     /**
-     * Construye la representacion textual de la partida (RF10) desde la
+     * Construye la representacion textual de la partida desde la
      * perspectiva de un jugador: su mano se muestra completa, la del rival solo
      * en cantidad.
      *

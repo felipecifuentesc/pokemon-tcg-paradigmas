@@ -1,6 +1,6 @@
 #lang racket
 
-;; Test Paso 3 - RF04 (deck) + RF05 (shuffleDeck)
+;; Test Paso 3 - deck + shuffleDeck
 
 (require "../main.rkt")
 
@@ -61,10 +61,10 @@
 (define ct6 (card 'trainer "Profesora Encina" "partidario" "Descarta tu mano y roba 7" accion-cambio))
 
 ;; ============================================================
-;; RF04 - Crear mazos (del enunciado)
+;; Crear mazos (del enunciado)
 ;; ============================================================
 
-(displayln "=== PRUEBAS RF04 - TDA DECK ===\n")
+(displayln "=== PRUEBAS TDA DECK ===\n")
 
 (define d1 (deck
             c1 c1 c1 c1 c4 c4 c4 c2 c2 c2 c2 c3 c3 c3 c3 c5 c5 c5 c6 c6
@@ -88,10 +88,10 @@
 (display "Primera carta d1: ") (displayln (card-name (deck-first-card d1)))
 
 ;; ============================================================
-;; RF05 - Barajar mazos
+;; Barajar mazos
 ;; ============================================================
 
-(displayln "\n=== PRUEBAS RF05 - SHUFFLE ===\n")
+(displayln "\n=== PRUEBAS SHUFFLE ===\n")
 
 ;; Verificar determinismo: misma semilla = mismo resultado
 (define d1s (shuffleDeck d1 1531312))
@@ -118,4 +118,4 @@
 (display "  randomPuro(3) = ") (displayln (randomPuro 3))
 (display "  randomPuro(1531312) = ") (displayln (randomPuro 1531312))
 
-(displayln "\n=== PRUEBAS RF04+RF05 COMPLETADAS ===")
+(displayln "\n=== PRUEBAS COMPLETADAS ===")

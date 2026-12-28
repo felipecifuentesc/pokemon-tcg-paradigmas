@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ============================================================
-;; Script de verificación rápida - Paso 1 (RF01 + RF02)
+;; Script de verificación rápida - Paso 1
 ;; ============================================================
 
 (require "../main.rkt")
@@ -15,7 +15,7 @@
 (define accion-robar-carta (lambda (juego args) juego))
 
 ;; ============================================================
-;; PRUEBAS TDA ATAQUE (RF02)
+;; PRUEBAS TDA ATAQUE
 ;; ============================================================
 
 (displayln "=== PRUEBAS TDA ATAQUE ===")

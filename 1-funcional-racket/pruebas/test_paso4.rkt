@@ -1,5 +1,5 @@
 #lang racket
-;; Test Paso 4 - RF06 (initGame)
+;; Test Paso 4 - initGame
 (require "../main.rkt")
 
 ;; Stubs
@@ -71,7 +71,7 @@
 ;; ============================================================
 ;; PRUEBAS initGame
 ;; ============================================================
-(displayln "=== PRUEBAS RF06 - initGame ===\n")
+(displayln "=== PRUEBAS initGame ===\n")
 
 (define g0 (initGame d1 d2 1531312))
 
@@ -128,4 +128,4 @@
                 (length (player-prizes p1))
                 (length (player-deck p1)))))
 
-(displayln "\n=== PRUEBAS RF06 COMPLETADAS ===")
+(displayln "\n=== PRUEBAS COMPLETADAS ===")

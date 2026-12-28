@@ -1,5 +1,5 @@
 /**
- * Carta base del juego (RF01). Clase abstracta de la que derivan las tres
+ * Carta base del juego. Clase abstracta de la que derivan las tres
  * familias: energia, Pokemon y entrenador. Reune los atributos comunes y
  * asigna el id autoincremental unico compartido por todas las cartas.
  */

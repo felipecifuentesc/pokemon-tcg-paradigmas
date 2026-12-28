@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Carga de conveniencia (opcion 8 del menu, no es un RF evaluado). Reproduce el
+ * Carga de conveniencia (opcion 8 del menu). Reproduce el
  * set de cartas reales y los dos mazos de 60 usados en la version en Prolog (linea Rayo /
  * Lucha), cubriendo: 3 entrenadores con efectos distintos, varios basicos y
  * evoluciones, un Pokemon con habilidad (Pidgeot), un Pokemon EX (Pikachu ex),

@@ -3,7 +3,7 @@ import java.util.List;
 /**
  * Efecto de dano variable: lanza N monedas y aplica al Pokemon activo rival un
  * dano igual a (numero de caras) x (dano por cara). Ejemplifica un ataque cuyo
- * dano depende del efecto (RF18).
+ * dano depende del efecto.
  */
 public class EfectoDanoMoneda implements Efecto {
 

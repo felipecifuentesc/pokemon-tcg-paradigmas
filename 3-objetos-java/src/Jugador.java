@@ -2,13 +2,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Jugador (RF01). Posee su mazo, mano, banca, Pokemon activo, zona de premios y
+ * Jugador. Posee su mazo, mano, banca, Pokemon activo, zona de premios y
  * pila de descarte. Ofrece las operaciones basicas usadas al iniciar la partida
  * (robar, mulligan, ubicar premios).
  */
 public class Jugador {
 
-    /** Maximo de Pokemon en la banca (regla 8). */
+    /** Maximo de Pokemon en la banca. */
     private static final int MAX_BANCA = 5;
 
     /** Nombre del jugador. */
@@ -166,7 +166,7 @@ public class Jugador {
     }
 
     /**
-     * Juega un Pokemon basico de la mano a la banca (RF11).
+     * Juega un Pokemon basico de la mano a la banca.
      *
      * @param carta carta de la mano a jugar
      */
@@ -190,7 +190,7 @@ public class Jugador {
     }
 
     /**
-     * Pone un Pokemon de la banca como activo (RF12). Si ya habia un activo,
+     * Pone un Pokemon de la banca como activo. Si ya habia un activo,
      * paga su costo de retirada descartando esas energias y pasa a la banca.
      *
      * @param objetivo Pokemon en juego que esta en la banca
@@ -222,7 +222,7 @@ public class Jugador {
     }
 
     /**
-     * Une una energia de la mano a un Pokemon en juego (RF14). Solo una vez por
+     * Une una energia de la mano a un Pokemon en juego. Solo una vez por
      * turno.
      *
      * @param energia  energia de la mano
@@ -245,7 +245,7 @@ public class Jugador {
     }
 
     /**
-     * Evoluciona un Pokemon en juego con una carta de evolucion de la mano (RF15).
+     * Evoluciona un Pokemon en juego con una carta de evolucion de la mano.
      *
      * @param objetivo  Pokemon en juego a evolucionar
      * @param evolucion carta de evolucion (de la mano)
@@ -326,7 +326,7 @@ public class Jugador {
     }
 
     /**
-     * Construye la representacion textual del estado del jugador (RF10).
+     * Construye la representacion textual del estado del jugador.
      *
      * @param verMano true para listar la mano; false para mostrar solo su cantidad
      * @return texto con activo, banca, mano, premios, mazo y descarte

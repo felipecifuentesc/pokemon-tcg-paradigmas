@@ -5,7 +5,7 @@ import java.util.Map;
 import java.util.Scanner;
 
 /**
- * Punto de entrada del programa. Solo gestiona el menu interactivo (RF02):
+ * Punto de entrada del programa. Solo gestiona el menu interactivo:
  * lee la opcion, delega en los TDA correspondientes y muestra la
  * retroalimentacion. No contiene logica de dominio del juego.
  */
@@ -23,7 +23,7 @@ public class    Main {
     /** Partida en curso (null si aun no se ha iniciado). */
     private static Juego juego = null;
 
-    /** Recomendaciones de IA obtenidas y guardadas (RF-Opcional). */
+    /** Recomendaciones de IA obtenidas y guardadas. */
     private static final List<String> recomendacionesIA = new ArrayList<>();
 
     /**
@@ -80,29 +80,29 @@ public class    Main {
         System.out.println("Bienvenido. Seleccione una opcion:");
         System.out.println();
         System.out.println("--- Construccion / Setup ---");
-        System.out.println(" 1. Crear carta de energia            (RF03)");
-        System.out.println(" 2. Crear ataque                      (RF04)");
-        System.out.println(" 3. Crear carta Pokemon               (RF05)");
-        System.out.println(" 4. Crear carta de entrenador         (RF06)");
-        System.out.println(" 5. Crear mazo (a partir de cartas)   (RF07)");
-        System.out.println(" 6. Barajar un mazo (con semilla)     (RF08)");
-        System.out.println(" 7. Iniciar juego (2 mazos + semilla) (RF09)");
+        System.out.println(" 1. Crear carta de energia");
+        System.out.println(" 2. Crear ataque");
+        System.out.println(" 3. Crear carta Pokemon");
+        System.out.println(" 4. Crear carta de entrenador");
+        System.out.println(" 5. Crear mazo (a partir de cartas)");
+        System.out.println(" 6. Barajar un mazo (con semilla)");
+        System.out.println(" 7. Iniciar juego (2 mazos + semilla)");
         System.out.println(" 8. Cargar partida de demostracion    (Demo)");
         System.out.println();
         System.out.println("--- Durante la partida ---");
-        System.out.println(" 9. Mostrar estado del juego          (RF10)");
-        System.out.println("10. Jugar Pokemon a la banca          (RF11)");
-        System.out.println("11. Cambiar Pokemon activo            (RF12)");
-        System.out.println("12. Robar carta del mazo              (RF13)");
-        System.out.println("13. Unir energia a un Pokemon         (RF14)");
-        System.out.println("14. Evolucionar un Pokemon            (RF15)");
-        System.out.println("15. Usar carta de entrenador          (RF16)");
-        System.out.println("16. Usar habilidad de un Pokemon      (RF17)");
-        System.out.println("17. Usar ataque del activo / pasar    (RF18)");
+        System.out.println(" 9. Mostrar estado del juego");
+        System.out.println("10. Jugar Pokemon a la banca");
+        System.out.println("11. Cambiar Pokemon activo");
+        System.out.println("12. Robar carta del mazo");
+        System.out.println("13. Unir energia a un Pokemon");
+        System.out.println("14. Evolucionar un Pokemon");
+        System.out.println("15. Usar carta de entrenador");
+        System.out.println("16. Usar habilidad de un Pokemon");
+        System.out.println("17. Usar ataque del activo / pasar");
         System.out.println();
         System.out.println("--- Extras ---");
-        System.out.println("18. Obtener recomendaciones IA        (RF-Opcional)");
-        System.out.println("19. Ver recomendaciones IA guardadas  (RF-Opcional)");
+        System.out.println("18. Obtener recomendaciones IA");
+        System.out.println("19. Ver recomendaciones IA guardadas");
         System.out.println();
         System.out.println(" 0. Salir");
         System.out.println();
@@ -122,7 +122,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 1 (RF03): pide los datos y crea una carta de energia.
+     * Opcion 1: pide los datos y crea una carta de energia.
      *
      * @param sc lector de entrada
      */
@@ -141,7 +141,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 2 (RF04): pide los datos y crea un ataque (con efecto vacio por ahora).
+     * Opcion 2: pide los datos y crea un ataque (con efecto vacio por ahora).
      *
      * @param sc lector de entrada
      */
@@ -189,7 +189,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 3 (RF05): pide los datos y crea una carta Pokemon, reutilizando
+     * Opcion 3: pide los datos y crea una carta Pokemon, reutilizando
      * ataques ya creados.
      *
      * @param sc lector de entrada
@@ -254,7 +254,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 4 (RF06): pide los datos y crea una carta de entrenador (con efecto
+     * Opcion 4: pide los datos y crea una carta de entrenador (con efecto
      * vacio por ahora).
      *
      * @param sc lector de entrada
@@ -338,7 +338,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 5 (RF07): arma un mazo agregando cartas ya creadas (por indice y
+     * Opcion 5: arma un mazo agregando cartas ya creadas (por indice y
      * cantidad de copias) y valida las reglas de construccion.
      *
      * @param sc lector de entrada
@@ -385,7 +385,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 6 (RF08): baraja un mazo elegido usando una semilla reproducible.
+     * Opcion 6: baraja un mazo elegido usando una semilla reproducible.
      *
      * @param sc lector de entrada
      */
@@ -413,7 +413,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 18 (RF-Opcional): consulta a Google Gemini recomendaciones en base
+     * Opcion 18: consulta a Google Gemini recomendaciones en base
      * al estado de la partida o a un mazo, y las guarda.
      *
      * @param sc lector de entrada
@@ -464,7 +464,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 19 (RF-Opcional): muestra las recomendaciones de IA guardadas.
+     * Opcion 19: muestra las recomendaciones de IA guardadas.
      */
     private static void verRecomendacionesIA() {
         if (recomendacionesIA.isEmpty()) {
@@ -495,7 +495,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 7 (RF09): inicia una partida a partir de dos mazos y una semilla.
+     * Opcion 7: inicia una partida a partir de dos mazos y una semilla.
      *
      * @param sc lector de entrada
      */
@@ -528,7 +528,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 9 (RF10): imprime el estado de la partida desde la perspectiva de
+     * Opcion 9: imprime el estado de la partida desde la perspectiva de
      * un jugador. La logica arma el string; aqui solo se imprime.
      *
      * @param sc lector de entrada
@@ -547,7 +547,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 10 (RF11): juega un Pokemon basico de la mano a la banca.
+     * Opcion 10: juega un Pokemon basico de la mano a la banca.
      *
      * @param sc lector de entrada
      */
@@ -581,7 +581,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 11 (RF12): pone un Pokemon de la banca como activo.
+     * Opcion 11: pone un Pokemon de la banca como activo.
      *
      * @param sc lector de entrada
      */
@@ -616,7 +616,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 13 (RF14): une una energia de la mano a un Pokemon en juego.
+     * Opcion 13: une una energia de la mano a un Pokemon en juego.
      *
      * @param sc lector de entrada
      */
@@ -647,7 +647,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 14 (RF15): evoluciona un Pokemon en juego con una carta de la mano.
+     * Opcion 14: evoluciona un Pokemon en juego con una carta de la mano.
      *
      * @param sc lector de entrada
      */
@@ -678,7 +678,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 17 (RF18): usa un ataque del Pokemon activo, o pasa el turno.
+     * Opcion 17: usa un ataque del Pokemon activo, o pasa el turno.
      *
      * @param sc lector de entrada
      */
@@ -721,7 +721,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 15 (RF16): usa una carta de entrenador de la mano.
+     * Opcion 15: usa una carta de entrenador de la mano.
      *
      * @param sc lector de entrada
      */
@@ -748,7 +748,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 16 (RF17): usa la habilidad de un Pokemon en juego.
+     * Opcion 16: usa la habilidad de un Pokemon en juego.
      *
      * @param sc lector de entrada
      */
@@ -883,7 +883,7 @@ public class    Main {
     }
 
     /**
-     * Opcion 12 (RF13): roba una carta del mazo del jugador actual.
+     * Opcion 12: roba una carta del mazo del jugador actual.
      */
     private static void robarCarta() {
         if (sinPartida()) {

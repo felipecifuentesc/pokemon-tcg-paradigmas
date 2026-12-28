@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Carta Pokemon (RF05). Puede ser basica o evolucion. Tiene PS, tipo, posible
+ * Carta Pokemon. Puede ser basica o evolucion. Tiene PS, tipo, posible
  * debilidad y resistencia, costo de retirada, marca EX, una habilidad opcional
  * (un Ataque sin costo) y hasta 3 ataques (2 si tiene habilidad).
  */

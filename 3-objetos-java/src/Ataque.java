@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Ataque de un Pokemon (RF04). Se reutiliza como habilidad usando un costo
+ * Ataque de un Pokemon. Se reutiliza como habilidad usando un costo
  * vacio. El efecto adicional se resuelve polimorficamente mediante Efecto.
  */
 public class Ataque {
@@ -53,8 +53,8 @@ public class Ataque {
     }
 
     /**
-     * Indica si las energias dadas alcanzan para pagar el costo del ataque
-     * (RF18). Los costos "Incolora" se pagan con energias de cualquier tipo.
+     * Indica si las energias dadas alcanzan para pagar el costo del ataque.
+     * Los costos "Incolora" se pagan con energias de cualquier tipo.
      *
      * @param energias energias unidas al Pokemon
      * @return true si el costo puede pagarse

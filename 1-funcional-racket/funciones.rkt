@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ============================================================
-;; Funciones de juego (RF08-RF15)
+;; Funciones de juego
 ;; ============================================================
 
 (require "base.rkt")
@@ -136,7 +136,7 @@
     (max resultado 0)))
 
 ;; ============================================================
-;; RF08 - playToBench
+;; playToBench
 ;; ============================================================
 
 ;; Descripción: Pone un Pokémon básico de la mano del jugador
@@ -169,7 +169,7 @@
          (game-set-next-id g1 (+ (game-next-id juego) 1)))])))
 
 ;; ============================================================
-;; RF09 - changeActivePokemon
+;; changeActivePokemon
 ;; ============================================================
 
 ;; Descripción: Pone un Pokémon de la banca como activo. Si ya hay
@@ -213,7 +213,7 @@
          (game-update-current-player juego nuevo-jugador))])))
 
 ;; ============================================================
-;; RF10 - drawCardFromDeck
+;; drawCardFromDeck
 ;; ============================================================
 
 ;; Descripción: Roba la primera carta del mazo del jugador actual.
@@ -247,7 +247,7 @@
          g5)])))
 
 ;; ============================================================
-;; RF11 - useEnergyCard
+;; useEnergyCard
 ;; ============================================================
 
 ;; Descripción: Adjunta una carta de energía de la mano a un
@@ -275,7 +275,7 @@
          g2)])))
 
 ;; ============================================================
-;; RF12 - evolvePokemon
+;; evolvePokemon
 ;; ============================================================
 
 ;; Descripción: Evoluciona un Pokémon en juego con una carta de
@@ -304,7 +304,7 @@
          (game-update-current-player juego nuevo-jugador))])))
 
 ;; ============================================================
-;; RF13 - useTrainerCard
+;; useTrainerCard
 ;; ============================================================
 
 ; Descripción: Usa una carta de entrenador de la mano. Las de tipo
@@ -335,7 +335,7 @@
          g3)])))
 
 ;; ============================================================
-;; RF14 - usePokemonAbility
+;; usePokemonAbility
 ;; ============================================================
 
 ; Descripción: Usa la habilidad de un Pokémon en juego del jugador.
@@ -354,7 +354,7 @@
        ((ability-action (card-ability (pip-card pip))) juego args)])))
 
 ;; ============================================================
-;; RF15 - usePokemonAttack
+;; usePokemonAttack
 ;; ============================================================
 
 ;; Descripción: Usa un ataque del Pokémon activo. Aplica daño con
