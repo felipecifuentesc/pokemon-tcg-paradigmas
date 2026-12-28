@@ -4,7 +4,7 @@ El mismo juego de cartas, resuelto tres veces: con programación **funcional** (
 
 Las tres versiones modelan una partida entre dos jugadores: mazos de 60 cartas, mano inicial, premios, banca, energías, evoluciones, cartas de entrenador, habilidades y ataques. Lo interesante es comparar cómo cambia la solución cuando cambia la forma de pensar el problema.
 
-![Partida en Prolog, turno a turno](docs/capturas/prolog.png)
+![Partida en la interfaz gráfica de la versión en Java](docs/capturas/ventana.png)
 
 ## Cómo resuelve cada paradigma el mismo problema
 
@@ -34,10 +34,15 @@ swipl pruebas1.pl
 # Java 11
 cd 3-objetos-java
 javac -encoding UTF-8 -d out src/*.java
-java -cp out Main
+java -cp out VentanaJuego   # interfaz gráfica
+java -cp out Main           # menú de consola
 ```
 
-En Java, la opción **8** carga una partida de demostración y la **9** muestra su estado. El [manual](docs/MANUAL.md) explica el resto.
+La interfaz gráfica es para dos personas en el mismo computador. El [manual](docs/MANUAL.md) explica cómo jugar y cómo usar las otras versiones.
+
+Así se ve una partida en Prolog, turno a turno:
+
+![Partida en Prolog](docs/capturas/prolog.png)
 
 ## Diseño de la versión en Java
 
@@ -66,17 +71,20 @@ classDiagram
     Ataque --> Efecto
 ```
 
-La clase `RecomendadorIA` es opcional: envía el estado de la partida a Google Gemini y muestra sugerencias de juego. La clave se lee de una variable de entorno y el resto del programa funciona sin ella.
+Hay dos formas de usar el juego, `VentanaJuego` (Swing) y `Main` (consola). Ambas llaman a los mismos métodos de `Juego`, que es donde están las reglas.
+
+La clase `RecomendadorIA` es opcional y se usa desde la consola: envía el estado de la partida a Google Gemini y muestra sugerencias de juego. La clave se lee de una variable de entorno y el resto del programa funciona sin ella.
 
 ## Limitaciones
 
 - Es un modelo de las reglas principales, no una implementación completa del juego oficial.
-- Las versiones en Racket y Prolog se usan desde scripts; solo la de Java tiene menú interactivo.
+- Las versiones en Racket y Prolog se usan desde scripts; solo la de Java es interactiva.
+- En Java, una habilidad se puede usar más de una vez por turno, aunque su texto diga lo contrario.
 - Las cartas de ejemplo cambian entre versiones, así que las partidas no son comparables jugada a jugada.
 
 ## Contexto
 
-Lo desarrollé en 2026 como laboratorios del ramo Paradigmas de Programación, en la Universidad de Santiago de Chile. El curso entregó las reglas, las enumeraciones de `base.rkt`, el generador pseudoaleatorio y parte de las cartas y del guion de pruebas.
+La lógica de las tres versiones la desarrollé en 2026 como laboratorios del ramo Paradigmas de Programación, en la Universidad de Santiago de Chile. El curso entregó las reglas, las enumeraciones de `base.rkt`, el generador pseudoaleatorio y parte de las cartas y del guion de pruebas. La interfaz gráfica es posterior al curso.
 
 ## Licencia
 

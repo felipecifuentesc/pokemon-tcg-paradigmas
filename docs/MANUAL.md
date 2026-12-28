@@ -40,6 +40,30 @@ Cada script juega una partida hasta derrotar a un Pokémon, muestra el estado de
 ```bash
 cd 3-objetos-java
 javac -encoding UTF-8 -d out src/*.java
+```
+
+### Interfaz gráfica
+
+```bash
+java -cp out VentanaJuego
+```
+
+Carga una partida entre dos personas que comparten el computador. Para repetir una partida, agrega su semilla: `java -cp out VentanaJuego 11111`.
+
+![Inicio de una partida](capturas/ventana-inicio.png)
+
+1. Presiona **Mostrar mis cartas** y luego **Robar una carta**. Robar solo se puede como primera acción del turno.
+2. Elige un Pokémon básico de tu mano y presiona **Jugar a la banca**.
+3. Elige ese Pokémon en la banca y presiona **Poner como activo**.
+4. Elige una energía de tu mano y únela a un Pokémon. Puedes unir una por turno.
+5. Elige tu Pokémon activo para ver sus ataques. Los que no puedes pagar aparecen desactivados.
+6. Atacar termina el turno. Si no quieres atacar, presiona **Terminar el turno**.
+
+Al cambiar el turno, las cartas quedan boca abajo hasta que la otra persona las muestre. Gana quien toma sus 6 premios o deja al rival sin Pokémon en juego. También se gana si el rival debe robar y no le quedan cartas.
+
+### Menú de consola
+
+```bash
 java -cp out Main
 ```
 
@@ -53,7 +77,7 @@ java -cp out Main
 | 17 | Atacar, o ingresar `-1` para pasar el turno |
 | 18 y 19 | Pedir y ver recomendaciones de IA (opcional) |
 
-### Primera partida
+#### Primera partida
 
 1. Elige `8` y escribe una semilla, por ejemplo `11111`.
 2. Elige `9` para ver la mesa desde la perspectiva del jugador 1 o 2.
@@ -62,7 +86,7 @@ java -cp out Main
 
 ![Partida de demostración en Java](capturas/java.png)
 
-### Recomendaciones de IA
+#### Recomendaciones de IA
 
 Necesitas internet y una clave de Google Gemini. En PowerShell:
 
