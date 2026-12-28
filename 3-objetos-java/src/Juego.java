@@ -85,6 +85,14 @@ public class Juego {
         return x;
     }
 
+    /**
+     * @param numero 1 o 2
+     * @return el jugador con ese numero
+     */
+    public Jugador getJugador(int numero) {
+        return (numero == 2) ? jugador2 : jugador1;
+    }
+
     /** @return jugador cuyo turno es el actual */
     public Jugador getTurno() {
         return turno;

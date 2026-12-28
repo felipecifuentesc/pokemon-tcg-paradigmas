@@ -52,6 +52,11 @@ public class CartaEnJuego {
         return energias;
     }
 
+    /** @return PS que le quedan (nunca menos de 0) */
+    public int getPsRestantes() {
+        return Math.max(0, pokemon.getPs() - danoAcumulado);
+    }
+
     /** @return estado especial actual */
     public EstadoPokemon getEstado() {
         return estado;

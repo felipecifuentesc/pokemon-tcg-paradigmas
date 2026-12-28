@@ -42,6 +42,16 @@ public class Ataque {
         return nombre;
     }
 
+    /** @return texto descriptivo del ataque */
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    /** @return copia del costo: tipo de energia -&gt; cantidad */
+    public Map<String, Integer> getCosto() {
+        return new LinkedHashMap<>(costo);
+    }
+
     /** @return efecto asociado al ataque o habilidad */
     public Efecto getEfecto() {
         return efecto;

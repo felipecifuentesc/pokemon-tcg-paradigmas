@@ -37,6 +37,11 @@ public class CartaEntrenador extends Carta {
         return tipo.equals("partidario");
     }
 
+    /** @return texto descriptivo de la carta */
+    public String getTexto() {
+        return texto;
+    }
+
     /** @return efecto asociado a la carta de entrenador */
     public Efecto getEfecto() {
         return efecto;

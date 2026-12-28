@@ -64,6 +64,21 @@ public class Jugador {
         return banca;
     }
 
+    /** @return cantidad de cartas que quedan en el mazo */
+    public int cartasEnMazo() {
+        return mazo.cantidad();
+    }
+
+    /** @return cantidad de cartas en la pila de descarte */
+    public int cartasEnDescarte() {
+        return descarte.size();
+    }
+
+    /** @return true si el jugador ya unio una energia este turno */
+    public boolean haUnidoEnergia() {
+        return energiaUnidaEsteTurno;
+    }
+
     /** @return Pokemon activo, o null si no hay */
     public CartaEnJuego getActivo() {
         return activo;
