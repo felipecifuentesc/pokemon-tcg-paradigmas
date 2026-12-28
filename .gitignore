@@ -1,0 +1,15 @@
+# Compilados
+out/
+*.class
+compiled/
+
+# Copias de los editores
+*.bak
+*~
+.idea/
+*.iml
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
